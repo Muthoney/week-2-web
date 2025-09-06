@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        header, main, footer {
+            margin-bottom: 30px;
+        }
+        form {
+            max-width: 600px;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 15px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 15px;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Enhanced HTML5 Form Example</h1>
+    <p>This form demonstrates a variety of HTML5 input fields, validation, and semantic structure.</p>
+</header>
+
+<main>
+    <section>
+        <h2>Features List</h2>
+        <ul>
+            <li>Text, email, password, and number inputs</li>
+            <li>Select dropdowns and radio buttons</li>
+            <li>Checkboxes and textarea</li>
+            <li>Readonly and required fields</li>
+            <li>HTML5 validation</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Sample Table</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Required Fields</td>
+                    <td>User must fill these fields before submission</td>
+                </tr>
+                <tr>
+                    <td>Readonly Field</td>
+                    <td>Cannot be edited but still submitted</td>
+                </tr>
+                <tr>
+                    <td>Validation</td>
+                    <td>Ensures correct data types</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>HTML5 Form</h2>
+        <form action="#" method="POST">
+            <!-- Text input -->
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required autocomplete="name">
+
+            <!-- Email input -->
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required autocomplete="email">
+
+            <!-- Password input -->
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required minlength="6">
+
+            <!-- Number input -->
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="1" max="120" required>
+
+            <!-- Select dropdown -->
+            <label for="country">Country:</label>
+            <select id="country" name="country" required>
+                <option value="">Select your country</option>
+                <option value="kenya">Kenya</option>
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+                <option value="canada">Canada</option>
+            </select>
+
+            <!-- Radio buttons -->
+            <label>Gender:</label>
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+
+            <!-- Checkboxes -->
+            <label>Interests:</label>
+            <input type="checkbox" id="coding" name="interests" value="coding">
+            <label for="coding">Coding</label>
+            <input type="checkbox" id="reading" name="interests" value="reading">
+            <label for="reading">Reading</label>
+            <input type="checkbox" id="traveling" name="interests" value="traveling">
+            <label for="traveling">Traveling</label>
+
+            <!-- Textarea -->
+            <label for="bio">Short Bio:</label>
+            <textarea id="bio" name="bio" rows="4" placeholder="Tell us a little about yourself"></textarea>
+
+            <!-- Readonly input -->
+            <label for="ref">Reference Code:</label>
+            <input type="text" id="ref" name="ref" value="REF2025" readonly>
+
+            <!-- Submit button -->
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Media Example</h2>
+        <img src="https://via.placeholder.com/300x150" alt="Placeholder Image">
+        <video width="320" height="240" controls>
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Enhanced Form Demo</p>
+</footer>
+
+</body>
+</html>
+
